@@ -10,6 +10,8 @@
 ![Remote Monitoring](https://img.shields.io/badge/feature-remote_monitoring-success)
 ![WinForms](https://img.shields.io/badge/UI-WinForms-512BD4)
 
+#⚠️ATENÇÃO: O conteúdo à seguir foi migrado para este repositório, por fins de perda de conteúdo no anterior⚠️.
+
 O presente repositório contém o projeto **Control Lab System (CLS)**, um sistema criado com finalidade acadêmica para **gerenciamento, monitoramento e controle de laboratórios de informática em ambiente educacional**.
 
 Este sistema foi idealizado como projeto de TCC, unindo conceitos de **redes de computadores, comunicação cliente-servidor, banco de dados, monitoramento remoto e administração de ambientes laboratoriais**, tendo como principal objetivo auxiliar docentes no gerenciamento de salas computacionais de maneira centralizada, organizada e funcional.
